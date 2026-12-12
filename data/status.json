@@ -1,16 +1,17 @@
 {
-  "checked_at_utc": "2026-12-11T00:12:39.984248+00:00",
+  "checked_at_utc": "2026-12-12T00:31:45.571527+00:00",
   "datasets": {
     "prices": {
       "label": "Residential property prices (CSO HPM09)",
       "source_url": "https://ws.cso.ie/public/api.restful/PxStat.Data.Cube_API.ReadDataset/HPM09/CSV/1.0/en",
       "rows": 20880,
       "latest": null,
-      "refreshed_at_utc": "2026-12-11T00:12:39.984248+00:00"
+      "refreshed_at_utc": "2026-12-12T00:31:45.571527+00:00"
     }
   },
   "errors": {
-    "rents": "HTTPError: 403 Client Error: Forbidden for url: https://ws.cso.ie/public/api.restful/PxStat.Data.Cube_API.ReadDataset/RIQ02/CSV/1.0/en"
+    "rents": "HTTPError: 403 Client Error: Forbidden for url: https://ws.cso.ie/public/api.restful/PxStat.Data.Cube_API.ReadDataset/RIQ02/CSV/1.0/en",
+    "news": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Ireland%20housing%20OR%20rents%20OR%20property%20market%20OR%20housing%20supply&hl=en-IE&gl=IE&ceid=IE:en"
   },
   "news_items": 30
 }
