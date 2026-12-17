@@ -1,17 +1,16 @@
 {
-  "checked_at_utc": "2026-12-16T17:58:10.641882+00:00",
+  "checked_at_utc": "2026-12-17T14:23:02.935812+00:00",
   "datasets": {
     "prices": {
       "label": "Residential property prices (CSO HPM09)",
       "source_url": "https://ws.cso.ie/public/api.restful/PxStat.Data.Cube_API.ReadDataset/HPM09/CSV/1.0/en",
-      "rows": 20880,
+      "rows": 20960,
       "latest": null,
-      "refreshed_at_utc": "2026-12-16T02:57:19.035381+00:00"
+      "refreshed_at_utc": "2026-12-17T14:23:02.935812+00:00"
     }
   },
   "errors": {
-    "prices": "HTTPError: 502 Server Error: Bad Gateway for url: https://ws.cso.ie/public/api.restful/PxStat.Data.Cube_API.ReadDataset/HPM09/CSV/1.0/en",
-    "rents": "HTTPError: 502 Server Error: Bad Gateway for url: https://ws.cso.ie/public/api.restful/PxStat.Data.Cube_API.ReadDataset/RIQ02/CSV/1.0/en"
+    "rents": "HTTPError: 403 Client Error: Forbidden for url: https://ws.cso.ie/public/api.restful/PxStat.Data.Cube_API.ReadDataset/RIQ02/CSV/1.0/en"
   },
   "news_items": 30
 }
